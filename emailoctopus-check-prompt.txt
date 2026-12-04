@@ -1,0 +1,9 @@
+Open my EmailOctopus dashboard in my logged-in browser and find out why my Mini Barn Market (MBM) email list looks like it only has about 6 contacts. It used to be long, much longer than the Farmhouse Getaways (FG) list, and we've emailed it before.
+
+1. List every list in the account with its subscriber count. Split each count by status: subscribed, pending, unsubscribed.
+2. Open the import history. For the Sept 2 import of contacts.csv (into the list called "Audience") and the Sept 24 import of deal-signups-tag.csv, tell me how many rows were imported, skipped and failed, and why.
+3. Check whether the big MBM list was merged into "Audience" or the FG list. Look for contacts from minibarnmarket.
+4. Open the Wix dashboard (farmhousegetaways.com, Premium plan cancelled Aug 2026). Check Contacts and Email Marketing for the old MBM list and tell me how many contacts are there. Don't export or delete anything yet.
+5. If MBM was on Mailchimp, MailerLite or Kit instead, check those logins too.
+
+Change nothing. Just report what you find, then tell me the safest way to get the full MBM list back into EmailOctopus.
